@@ -1,0 +1,38 @@
+{
+  "title": "Windows Compatibility - Window Management",
+  "rules": [
+    {
+      "description": "Mirror window management bindings via Raycast global(s)",
+      "manipulators": [
+        {
+          "type": "basic",
+          "from": {"key_code": "left_arrow", "modifiers": {
+            "mandatory": ["option"], "optional": ["any"]
+          }},
+          "to": [{"key_code": "h", "modifiers": ["option", "shift"]}]
+        },
+        {
+          "type": "basic",
+          "from": {"key_code": "right_arrow", "modifiers": {
+            "mandatory": ["option"], "optional": ["any"]
+          }},
+          "to": [{"key_code": "l", "modifiers": ["option", "shift"]}]
+        },
+        {
+          "type": "basic",
+          "from": {"key_code": "up_arrow", "modifiers": {
+            "mandatory": ["option"], "optional": ["any"]
+          }},
+          "to": [{"key_code": "k", "modifiers": ["option", "shift"]}]
+        },
+        {
+          "type": "basic",
+          "from": {"key_code": "down_arrow", "modifiers": {
+            "mandatory": ["option"], "optional": ["any"]
+          }},
+          "to": [{"key_code": "j", "modifiers": ["option", "shift"]}]
+        }
+      ]
+    }
+  ]
+}
