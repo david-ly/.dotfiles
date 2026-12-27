@@ -6,6 +6,12 @@
       "manipulators": [
         {
           "type": "basic",
+          "conditions": [
+            {
+              "type": "frontmost_application_unless",
+              "bundle_identifiers": ["^com\\.microsoft\\.VSCode$"]
+            }
+          ],
           "from": {"key_code": "a", "modifiers": {
             "mandatory": ["control"], "optional": ["any"]
           }},
@@ -13,6 +19,12 @@
         },
         {
           "type": "basic",
+          "conditions": [
+            {
+              "type": "frontmost_application_unless",
+              "bundle_identifiers": ["^com\\.microsoft\\.VSCode$"]
+            }
+          ],
           "from": {"key_code": "c", "modifiers": {
             "mandatory": ["control"], "optional": ["any"]
           }},
@@ -20,6 +32,12 @@
         },
         {
           "type": "basic",
+          "conditions": [
+            {
+              "type": "frontmost_application_unless",
+              "bundle_identifiers": ["^com\\.microsoft\\.VSCode$"]
+            }
+          ],
           "from": {"key_code": "v", "modifiers": {
             "mandatory": ["control"], "optional": ["any"]
           }},
@@ -27,6 +45,12 @@
         },
         {
           "type": "basic",
+          "conditions": [
+            {
+              "type": "frontmost_application_unless",
+              "bundle_identifiers": ["^com\\.microsoft\\.VSCode$"]
+            }
+          ],
           "from": {"key_code": "x", "modifiers": {
             "mandatory": ["control"], "optional": ["any"]
           }},
@@ -34,6 +58,12 @@
         },
         {
           "type": "basic",
+          "conditions": [
+            {
+              "type": "frontmost_application_unless",
+              "bundle_identifiers": ["^com\\.microsoft\\.VSCode$"]
+            }
+          ],
           "from": {"key_code": "z", "modifiers": {
             "mandatory": ["control"], "optional": ["any"]
           }},
@@ -41,6 +71,12 @@
         },
         {
           "type": "basic",
+          "conditions": [
+            {
+              "type": "frontmost_application_unless",
+              "bundle_identifiers": ["^com\\.microsoft\\.VSCode$"]
+            }
+          ],
           "from": {"key_code": "y", "modifiers": {
             "mandatory": ["control"], "optional": ["any"]
           }},
@@ -48,6 +84,12 @@
         },
         {
           "type": "basic",
+          "conditions": [
+            {
+              "type": "frontmost_application_unless",
+              "bundle_identifiers": ["^com\\.microsoft\\.VSCode$"]
+            }
+          ],
           "from": {"key_code": "b", "modifiers": {
             "mandatory": ["control"], "optional": ["any"]
           }},
@@ -55,6 +97,12 @@
         },
         {
           "type": "basic",
+          "conditions": [
+            {
+              "type": "frontmost_application_unless",
+              "bundle_identifiers": ["^com\\.microsoft\\.VSCode$"]
+            }
+          ],
           "from": {"key_code": "i", "modifiers": {
             "mandatory": ["control"], "optional": ["any"]
           }},
@@ -62,6 +110,12 @@
         },
         {
           "type": "basic",
+          "conditions": [
+            {
+              "type": "frontmost_application_unless",
+              "bundle_identifiers": ["^com\\.microsoft\\.VSCode$"]
+            }
+          ],
           "from": {"key_code": "u", "modifiers": {
             "mandatory": ["control"], "optional": ["any"]
           }},
@@ -69,6 +123,12 @@
         },
         {
           "type": "basic",
+          "conditions": [
+            {
+              "type": "frontmost_application_unless",
+              "bundle_identifiers": ["^com\\.microsoft\\.VSCode$"]
+            }
+          ],
           "from": {"key_code": "s", "modifiers": {
             "mandatory": ["control"], "optional": ["any"]
           }},
@@ -76,6 +136,12 @@
         },
         {
           "type": "basic",
+          "conditions": [
+            {
+              "type": "frontmost_application_unless",
+              "bundle_identifiers": ["^com\\.microsoft\\.VSCode$"]
+            }
+          ],
           "from": {"key_code": "f", "modifiers": {
             "mandatory": ["control"], "optional": ["any"]
           }},
@@ -83,6 +149,12 @@
         },
         {
           "type": "basic",
+          "conditions": [
+            {
+              "type": "frontmost_application_unless",
+              "bundle_identifiers": ["^com\\.microsoft\\.VSCode$"]
+            }
+          ],
           "from": {"key_code": "p", "modifiers": {
             "mandatory": ["control"], "optional": ["any"]
           }},
@@ -90,6 +162,12 @@
         },
         {
           "type": "basic",
+          "conditions": [
+            {
+              "type": "frontmost_application_unless",
+              "bundle_identifiers": ["^com\\.microsoft\\.VSCode$"]
+            }
+          ],
           "from": {"key_code": "n", "modifiers": {
             "mandatory": ["control"], "optional": ["any"]
           }},
@@ -97,6 +175,12 @@
         },
         {
           "type": "basic",
+          "conditions": [
+            {
+              "type": "frontmost_application_unless",
+              "bundle_identifiers": ["^com\\.microsoft\\.VSCode$"]
+            }
+          ],
           "from": {"key_code": "o", "modifiers": {
             "mandatory": ["control"], "optional": ["any"]
           }},
@@ -104,6 +188,12 @@
         },
         {
           "type": "basic",
+          "conditions": [
+            {
+              "type": "frontmost_application_unless",
+              "bundle_identifiers": ["^com\\.microsoft\\.VSCode$"]
+            }
+          ],
           "from": {"key_code": "w", "modifiers": {
             "mandatory": ["control"], "optional": ["any"]
           }},
@@ -111,6 +201,12 @@
         },
         {
           "type": "basic",
+          "conditions": [
+            {
+              "type": "frontmost_application_unless",
+              "bundle_identifiers": ["^com\\.microsoft\\.VSCode$"]
+            }
+          ],
           "from": {"key_code": "t", "modifiers": {
             "mandatory": ["control"], "optional": ["any"]
           }},
@@ -118,6 +214,12 @@
         },
         {
           "type": "basic",
+          "conditions": [
+            {
+              "type": "frontmost_application_unless",
+              "bundle_identifiers": ["^com\\.microsoft\\.VSCode$"]
+            }
+          ],
           "from": {"key_code": "t", "modifiers": {
             "mandatory": ["control", "shift"], "optional": ["any"]
           }},
@@ -125,6 +227,12 @@
         },
         {
           "type": "basic",
+          "conditions": [
+            {
+              "type": "frontmost_application_unless",
+              "bundle_identifiers": ["^com\\.microsoft\\.VSCode$"]
+            }
+          ],
           "from": {"key_code": "l", "modifiers": {
             "mandatory": ["control"], "optional": ["any"]
           }},
